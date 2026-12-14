@@ -1,0 +1,16 @@
+seq,cam,calib_step_frame,sync_signature,flags_confirmed,flags_false,main_root_cause,verdict,condition
+sequence_01,cam01,none,khong,0,0,none,Release,Do lech < 0.5 deg va 0 co camera; phat hanh sau khi rework track 3 (dai 5.44 m)
+sequence_01,cam03,8,khong,1,0,SNS,Rework,Hieu chinh extrinsic cam03 tu frame 8-19 (lech 1.10 deg / 18.7 px) ve < 0.5 deg
+sequence_01,cam05,none,khong,0,0,none,Release,Do lech < 0.5 deg va 0 co camera; phat hanh sau khi rework cam03 va track 3
+sequence_02,cam01,none,khong,0,0,none,Release,Do lech lon nhat 0.24 deg (< 0.5 deg) va 0 co loi; dat dieu kien phat hanh
+sequence_02,cam03,none,khong,0,0,none,Release,Do lech lon nhat 0.24 deg (< 0.5 deg) va 0 co loi; dat dieu kien phat hanh
+sequence_02,cam05,none,khong,0,0,none,Release,Do lech lon nhat 0.24 deg (< 0.5 deg) va 0 co loi; dat dieu kien phat hanh
+sequence_03,cam01,none,khong,0,0,none,Release,Do lech < 0.5 deg va 0 co camera; phat hanh sau khi rework track 2/4/6 (180 deg va 84 m/s)
+sequence_03,cam03,none,khong,0,0,none,Release,Do lech < 0.5 deg va 0 co camera; dat dieu kien phat hanh phan camera
+sequence_03,cam05,none,co,0,1,SNS,Hold,Mo them 1 luot anh tai frame 15 co xe chay de kiem tra do tre ~0.20 s (chenh chay-do 9.7 px)
+sequence_04,cam01,none,khong,0,0,none,Release,Do lech < 0.5 deg va 0 co camera; phat hanh sau khi rework track 5 (9.50 m) va track 90 (0 diem)
+sequence_04,cam03,none,khong,0,0,none,Release,Do lech < 0.5 deg va 0 co camera; dat dieu kien phat hanh phan camera
+sequence_04,cam05,none,khong,0,0,none,Release,Do lech < 0.5 deg va 0 co camera; dat dieu kien phat hanh phan camera
+sequence_05,cam01,12,khong,1,0,SNS,Rework,Hieu chinh extrinsic cam01 tu frame 12-19 (lech 0.75 deg / ~13 px) ve < 0.5 deg
+sequence_05,cam03,none,khong,0,0,none,Release,Do lech < 0.5 deg va 0 co camera; phat hanh sau khi rework cam01 va track 3/8 (95 m/s)
+sequence_05,cam05,none,khong,0,0,none,Release,Do lech < 0.5 deg va 0 co camera; phat hanh sau khi rework cam01 va track 3/8 (91 m/s)
