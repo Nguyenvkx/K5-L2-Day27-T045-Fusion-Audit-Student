@@ -1,0 +1,12 @@
+seq,frame,track_id,cam,reviewer,reason,finding
+sequence_01,7,4,cam03,P1,"flags_01 calib_step cam03 frame 8-19 (1.10 deg): mốc trước bước nhảy, xe đỗ","Đã xem: frame 7 hộp chiếu khớp xe đỗ (script 1.2 px) -> trước frame 8 calib còn đúng"
+sequence_01,10,4,cam03,P1,"flags_01 calib_step cam03 frame 8-19 (1.10 deg): xe đỗ trong đoạn lỗi","Đã xem: xe đỗ track 4 lệch khỏi thân xe (script 18.9 px ≈ 1.1 deg) -> cờ đúng"
+sequence_01,10,7,cam03,P1,"flags_01 calib_step cam03 frame 8-19 (1.10 deg): xe chạy 13.1 m/s để so với xe đỗ","Đã xem: xe chạy track 7 lệch tương đương xe đỗ (21.7 px vs 18.9 px), không phụ thuộc tốc độ -> calibration cam03 từ frame 8, SNS"
+sequence_01,12,3,cam01,P1,"flags_01 size_drift track 3 frame 10-19 (+25%)","Đã xem: box track 3 dài 5.44 m trong khi cụm điểm LiDAR của xe chỉ dài 4.35 m (bằng frame 0-2) -> kích thước trôi từ frame 10, cờ đúng, LBL"
+sequence_03,3,3,cam05,P3,"flags_03 moving_only cam05 frame 0-9 (9.7 px): xe đỗ","Đã xem: xe đỗ track 3 khớp ảnh (script 3.3 px ở frame 3; trung vị frame 0-9 là 1.7 px)"
+sequence_03,3,8,cam05,P3,"flags_03 moving_only cam05 frame 0-9 (9.7 px): xe chạy 10.6 m/s","Đã xem: người xem đánh giá cờ sai. Lý do: <P3 ghi điều đã thấy trên CVAT>. Số đo script trái chiều: xe chạy track 8 lệch 16.3 px trong khi xe đỗ khớp"
+sequence_03,7,2,cam01,P3,"flags_03 yaw_flip track 2 frame 6-9 (bước hướng 180 deg)","Đã xem: yaw track 2 là -180 deg ở frame 4-5 và 10-11 nhưng 0 deg ở frame 6-9 -> hướng box lật 180 deg đúng 4 frame, cờ đúng, LBL"
+sequence_03,12,4,cam01,P3,"flags_03 implied_speed track 4 frame 11-12 (84 m/s)","Đã xem: từ frame 12 track 4 nằm ở vị trí của track 6 (x 23.0 -> 31.5 m) và giữ tới hết sequence -> đổi ID với track 6 từ frame 12, cờ đúng, LBL"
+sequence_03,12,6,cam01,P3,"flags_03 implied_speed track 6 frame 11-12 (84 m/s)","Đã xem: từ frame 12 track 6 nằm ở vị trí cũ của track 4 (x 31.5 -> 23.1 m), cả hai là xe đỗ -> cùng một lần đổi ID, cờ đúng, LBL"
+sequence_04,5,5,cam01,P4,"flags_04 size_plausible track 5 (l = 9.50 m)","Đã xem: box dài 9.50 m nhưng cụm điểm LiDAR chỉ dài 4.77 m -> xe con, không phải xe buýt; box vẽ quá dài cả 20 frame, cờ đúng, LBL"
+sequence_04,6,90,cam01,P4,"flags_04 no_support track 90 frame 4-11 (0 điểm)","Đã xem: box track 90 ở y = -9.0 m, ngoài hàng xe đỗ (y -5.4 đến -6.6 m), 0 điểm LiDAR trong 8 frame -> box ma, cờ đúng, LBL/MDL"
