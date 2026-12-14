@@ -13,11 +13,11 @@ Nhóm 5 người. Dùng cột `Bí danh` (`P1` … `P5`) khi ghi cột `reviewer
 
 | STT | Họ tên | MSSV | Email | Bí danh | Vai trò |
 | --: | ------ | ---- | ----- | ------- | ------- |
-|   1 | Võ Khắc Xuân Nguyên    | 2A202603122  | ...   | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
-|   2 | Nguyễn Xuân Khánh    | 2A202603075  | ...   | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp, điền `checked`/`correct` trong `flags_0N.csv`) |
-|   3 | Nguyễn Viết Minh Hoành    | 2A202603281  | ...   | P3      | Trưởng nhật ký (người duy nhất ghi `audit_log.csv`, giữ quỹ 30 lượt) |
-|   4 | Vũ Việt Anh    | 2A202603214  | ...   | P4      | Trưởng QC (`qc6.csv`, `decision.md`, kiểm mỗi nhận định có một con số) |
-|   5 | Huỳnh Nhật Quang    | 2A202603113  | ...   | P5      | Điều phối (giữ giờ theo mốc, 5 slide `present.pdf`, `group_report.md`) |
+|   1 | Võ Khắc Xuân Nguyên    | 2A202603122  |    | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
+|   2 | Nguyễn Xuân Khánh    | 2A202603075  |   | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp, điền `checked`/`correct` trong `flags_0N.csv`) |
+|   3 | Nguyễn Viết Minh Hoành    | 2A202603281  |    | P3      | Trưởng nhật ký (người duy nhất ghi `audit_log.csv`, giữ quỹ 30 lượt) |
+|   4 | Vũ Việt Anh    | 2A202603214  |    | P4      | Trưởng QC (`qc6.csv`, `decision.md`, kiểm mỗi nhận định có một con số) |
+|   5 | Huỳnh Nhật Quang    | 2A202603113  |    | P5      | Điều phối (giữ giờ theo mốc, 5 slide `present.pdf`, `group_report.md`) |
 
 ## Phân máy CVAT
 
