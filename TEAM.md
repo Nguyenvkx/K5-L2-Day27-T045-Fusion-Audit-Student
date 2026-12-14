@@ -35,9 +35,9 @@ Tổng cả nhóm tối đa 30 lượt; tối đa 3 lượt mỗi track.
 
 ## Ghi nhận T1 · Ba nhân chứng (frame 0, sequence 01)
 
-- Xe đỗ track: ...
-- Xe chạy track: ...
-- Nhân chứng đang bất đồng (nếu có): ...
+- Xe đỗ track: 1 (cách 9,9 m, bên phải; 371 điểm LiDAR; lệch 1,0 px cam01, 1,4 px cam05)
+- Xe chạy track: 8 (10,7 m/s, cách 17,5 m; 376 điểm LiDAR; lệch 0,3 px cam01, 1,2 px cam03)
+- Nhân chứng đang bất đồng (nếu có): không. Ở frame 0 cả ba đồng ý trên cam01/03/05 (trung vị ≤ 2,1 px, < 9 px ≈ 0,5°), xe chạy không lệch hơn xe đỗ.
 
 ## Cá nhân
 
