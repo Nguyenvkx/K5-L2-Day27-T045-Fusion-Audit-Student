@@ -25,10 +25,10 @@ Một sequence chỉ nằm trên một máy CVAT; ai mở ảnh của sequence n
 
 | Sequence | Máy CVAT của | Quỹ lượt tối đa |
 | --- | --- | ---: |
-| sequence_01 | P1 | 10 |
-| sequence_02 | P2 | 10 |
-| sequence_03 | P3 | 10 |
-| sequence_04 | P4 | 10 |
+| sequence_01 | P1 | 10 lượt |
+| sequence_02 | P2 | 10 lượt |
+| sequence_03 | P3 | 10 lượt |
+| sequence_04 | P4 | 10 lượt |
 | sequence_05 (hold-out, sau `lock-d27`) | P5 | phần quỹ còn lại |
 
 Tổng cả nhóm tối đa 30 lượt; tối đa 3 lượt mỗi track.

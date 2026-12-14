@@ -3,14 +3,14 @@
 ## 1. Thông tin nhóm
 
 - Tên nhóm: T045
-- Nhánh thực hiện: A / B / C
+- Nhánh thực hiện: A (Cơ bản: chỉ chỉnh ngưỡng)
 - Danh sách thành viên, MSSV và phân công vai: xem [TEAM.md](../../TEAM.md)
 
 ## 2. Tóm tắt ngưỡng và kết quả kiểm định
 
 - Bảng ngưỡng đã khóa tại tag `lock-d27`: xem `ket-qua/thresholds.yaml`
 - Bảng đúng/sai bộ kiểm tra và tách calibration vs đồng bộ: xem `ket-qua/check_report.md`
-- Quỹ lượt mở ảnh đã dùng: `... / 30` lượt (chi tiết trong `ket-qua/audit_log.csv`)
+- Quỹ lượt mở ảnh đã dùng: `14 / 30` lượt (chi tiết trong `ket-qua/audit_log.csv`)
 
 ## 3. Kết quả sequence kiểm tra (sequence 05)
 
