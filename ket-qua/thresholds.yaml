@@ -1,0 +1,14 @@
+# Day 27 · ngưỡng đề xuất từ sequence_01–04;
+# Căn cứ: track_health_01..04.csv và thống kê theo frame bằng bộ đo trong fusion_checks_l2.py; chưa dùng hold-out.
+calib_deg: 0.5          # tiêu chí lô, không đổi
+calib_min_frames: 3     # lý do: mỗi sequence có 20 frame ở 10 Hz; seq01/cam03 vượt 0.5 độ liên tục 12 frame (8–19); chọn 3 để yêu cầu tín hiệu kéo dài và bỏ qua đột biến chỉ 1–2 frame.
+moving_px: 6.0          # lý do: 11/12 cặp sequence-camera có chênh lệch trung vị xe chạy trừ xe đỗ tối đa 4.48 px; seq03/cam05 có 10 frame liên tục ở mức 6.28–13.79 px; chọn 6 nằm giữa hai nhóm quan sát.
+moving_speed_ms: 3.0    # lý do: 25/41 track có tốc độ trung vị 0–0.75 m/s, 16/41 track đạt 6.77–13.36 m/s; 3.0 nằm giữa khoảng trống, cách nhóm xe đỗ 2.25 m/s nên nhiễu nhãn xe đỗ không bị tính là xe chạy
+size_cv: 0.05           # lý do: 40/41 track có size_cv <= 0.021, riêng seq01/track3 là 0.1111; chọn 0.05 giữa hai nhóm; luật size_drift thực tế kiểm mức đổi kích thước > 2*0.05 = 10% so với 3 frame đầu.
+yaw_jump_deg: 90        # lý do: 40/41 track có max_yaw_jump_deg = 0, riêng seq03/track2 đạt 180 độ; xe thật không quay > 90 độ trong 0.1 s nên 90 vẫn bắt được lật hướng không tròn 180
+v_max_car_ms: 30        # lý do: đo từng bước có 765/767 bước <= 14.07 m/s và 2 bước 84.44–84.46 m/s; 30 ≈ 2 lần tốc độ bước bình thường lớn nhất, bắt được cả nhảy ID giữa hai xe cách nhau 3 m
+no_support_frames: 3    # lý do: với min_points=10, cả 40 track còn lại có ít nhất 336 điểm/box/frame sau lọc mặt đường; seq04/track90 có 0 điểm trong 8 frame liên tục (4–11); chọn 3 để yêu cầu thiếu hỗ trợ kéo dài.
+min_points: 10
+match_gate_px: 120
+car_size_range: {l: [3.0, 6.0], w: [1.4, 2.3], h: [1.2, 2.2]}
+rules_on: [calib_step, moving_only, size_plausible, size_drift, implied_speed, no_support]
