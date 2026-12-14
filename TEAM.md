@@ -2,25 +2,36 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm (mã nhóm):
-- Lớp / Level:
-- Nhánh thực hiện: A / B / C
-- Repo nhóm: `K5-<Level>-DAY27-<TenNhom>-FusionAudit`
+- Tên nhóm (mã nhóm): T045
+- Lớp / Level: L2
+- Nhánh thực hiện: A (Cơ bản: chỉ chỉnh ngưỡng)
+- Repo nhóm: `K5-L2-DAY27-T045-FusionAudit`
 
 ## Thành viên
 
-Điền đầy đủ thành viên (4–5 người). Dùng cột `Bí danh` (`P1` … `P5`) khi ghi cột `reviewer` trong `ket-qua/audit_log.csv`.
+Nhóm 5 người. Dùng cột `Bí danh` (`P1` … `P5`) khi ghi cột `reviewer` trong `ket-qua/audit_log.csv`.
 
 | STT | Họ tên | MSSV | Email | Bí danh | Vai trò |
 | --: | ------ | ---- | ----- | ------- | ------- |
-|   1 | ...    | ...  | ...   | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
-|   2 | ...    | ...  | ...   | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) |
-|   3 | ...    | ...  | ...   | P3      | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt; kiêm Điều phối nếu nhóm 4) |
-|   4 | ...    | ...  | ...   | P4      | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) |
+|   1 | Võ Khắc Xuân Nguyên    | 2A202603122  | ...   | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
+|   2 | Nguyễn Xuân Khánh    | 2A202603075  | ...   | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp, điền `checked`/`correct` trong `flags_0N.csv`) |
+|   3 | Nguyễn Viết Minh Hoành    | 2A202603281  | ...   | P3      | Trưởng nhật ký (người duy nhất ghi `audit_log.csv`, giữ quỹ 30 lượt) |
+|   4 | Vũ Việt Anh    | 2A202603214  | ...   | P4      | Trưởng QC (`qc6.csv`, `decision.md`, kiểm mỗi nhận định có một con số) |
+|   5 | Huỳnh Nhật Quang    | 2A202603113  | ...   | P5      | Điều phối (giữ giờ theo mốc, 5 slide `present.pdf`, `group_report.md`) |
 
-*(Nếu nhóm 5 người, thêm dòng `5` với bí danh `P5`, vai trò `Điều phối (giữ giờ, 5 slide)`.)*
+## Phân máy CVAT
 
-Chia sequence 01–04 cho các máy: một sequence chỉ nằm trên một máy CVAT; ai mở ảnh của sequence nào thì sang máy đó. Trưởng nhật ký là người duy nhất ghi `audit_log.csv` để quỹ 30 lượt không bị đếm trùng.
+Một sequence chỉ nằm trên một máy CVAT; ai mở ảnh của sequence nào thì sang máy đó. Trưởng nhật ký (P3) là người duy nhất ghi `audit_log.csv` để quỹ 30 lượt không bị đếm trùng.
+
+| Sequence | Máy CVAT của | Quỹ lượt tối đa |
+| --- | --- | ---: |
+| sequence_01 | P1 | 10 |
+| sequence_02 | P2 | 10 |
+| sequence_03 | P3 | 10 |
+| sequence_04 | P4 | 10 |
+| sequence_05 (hold-out, sau `lock-d27`) | P5 | phần quỹ còn lại |
+
+Tổng cả nhóm tối đa 30 lượt; tối đa 3 lượt mỗi track.
 
 ## Ghi nhận T1 · Ba nhân chứng (frame 0, sequence 01)
 
